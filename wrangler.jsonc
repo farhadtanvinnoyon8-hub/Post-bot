@@ -5,5 +5,8 @@
   "keep_vars": true,
   "kv_namespaces": [
     { "binding": "BOT_KV" }
-  ]
+  ],
+  "triggers": {
+    "crons": ["* * * * *"]
+  }
 }
